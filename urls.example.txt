@@ -1,0 +1,6 @@
+# One URL per line. Lines starting with # are ignored.
+https://app1-contoso.msappproxy.net/
+https://api-contoso.msappproxy.net/api/
+app2-contoso.msappproxy.net
+# A full Entra login URL can be pasted as-is; its redirect_uri will be tested.
+https://login.microsoftonline.com/00000000-0000-0000-0000-000000000000/oauth2/authorize?client_id=00000000-0000-0000-0000-000000000000&redirect_uri=https%3a%2f%2fapp3-contoso.msappproxy.net%2f&state=AppProxyState%3a1.example

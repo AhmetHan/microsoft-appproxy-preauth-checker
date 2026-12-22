@@ -1,0 +1,7 @@
+# Scan results may contain sensitive internal information - never commit them
+appproxy_report_*
+*.csv
+*.json
+urls.txt
+__pycache__/
+.venv/
